@@ -139,3 +139,22 @@ From design to completion, our team have delivered another stunning bathroom ren
 - Complete bathroom renovation
 
 A perfect blend of style, comfort, and functionality... proving that pink is definitely not just a trend! 💕
+
+## Project 9 — Kitchen renovation, knocked through to open-plan
+Folder: `kitchen-3-open-plan/`
+- `before.jpg` — small enclosed kitchen seen through doorway from lounge (stud wall still in)
+- `after-galley-view.jpg` — dark green shaker units, marble-effect worktops, tall fridge housing, brass handles
+- `after-island-window.jpg` — island/peninsula, marble-effect splashback, brass tap, open to garden doors
+
+**Headline:** From a Dated to a Dream Kitchen!
+
+We completely renovated this kitchen, turning a small enclosed space into a beautiful open-plan area that's perfect for modern living.
+
+Work Included:
+- Removal of old kitchen and stud wall
+- New flooring
+- New sockets and electrical appliances
+- All plumbing works
+- Carpentry and kitchen fitting including worktops
+
+We love the contrast of the dark green cabinets with the marble-effect worktops, creating a sleek and contemporary look.
