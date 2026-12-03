@@ -48,3 +48,19 @@ Key Features:
 The combination of natural wood tones and contemporary tiling has created a bathroom that feels both luxurious and inviting
 
 From tired and dated to elegant and timeless.
+
+## Project 4 — Ensuite renovation
+Folder: `ensuite-1/`
+- `before.jpg` — original ensuite (white tiles, mosaic border, dark-top vanity)
+- `after-vanity-radiator.jpg` — rose-toned tiles, arched LED mirror, fluted floating vanity, brass towel rail, herringbone floor
+- `after-shower.jpg` — brass-framed bifold shower with rose tiles
+
+**Headline:** From a tired, dated ensuite to a beautiful, stylish space full of warmth, character and luxury.
+
+Here, we’ve introduced stunning rose-toned tiles, beautiful brushed brass accents, a fluted floating vanity with counter top basin and a matching fluted tap and finishing it with herringbone lvt flooring
+
+Every detail was carefully chosen to create a space that feels both modern and timeless
+
+We absolutely love how this ensuite has turned out! 🛁✨
+
+From old and dated to beautiful and bespoke
