@@ -158,3 +158,8 @@ Work Included:
 - Carpentry and kitchen fitting including worktops
 
 We love the contrast of the dark green cabinets with the marble-effect worktops, creating a sleek and contemporary look.
+
+## Brand photo — company vans
+- `brand/vans.jpg` — two silver Ford Transit Customs with DAJ livery (Y500 DAJ, Y900 DAJ) on a gravel drive under trees.
+- Phone shown on van livery: 07838 297882 (to confirm). Facebook + Instagram icons on van. Web: dajplumbing.co.uk
+- Use: About / "Meet the team" / trust section.
