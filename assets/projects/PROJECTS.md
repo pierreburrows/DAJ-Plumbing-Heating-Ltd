@@ -118,3 +118,24 @@ Our team carried out:
 - Worktop, appliance and finishing carpentry works
 
 The result is a clean, modern kitchen that maximises both space and functionality while giving the room a completely fresh new look.
+
+## Project 8 — Bathroom renovation (blush pink)
+Folder: `bathroom-4/`
+- `before.jpg` — white vanity with inset basin, carpeted floor, old shower tray
+- `after.jpg` — blush pink tiles, reeded-glass walk-in shower, bespoke wooden double vanity with vessel basins, brass taps + arched mirrors
+
+Note: before/after shot from similar angles (vanity in the same spot) — good slider candidate.
+
+**Headline:** We're absolutely in love with this stunning bathroom transformation! ✨
+
+Soft blush pink tiles, brushed brass finishes, elegant double bespoke vanity unit, and a spacious walk-in shower have come together to create a bathroom that's both luxurious and timeless.
+
+From design to completion, our team have delivered another stunning bathroom renovation, including:
+- Plumbing & electrical works
+- Wall tiling
+- LVT flooring
+- Walk-in shower installation
+- Bespoke vanity fitting
+- Complete bathroom renovation
+
+A perfect blend of style, comfort, and functionality... proving that pink is definitely not just a trend! 💕
