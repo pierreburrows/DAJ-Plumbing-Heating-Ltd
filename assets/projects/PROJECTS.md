@@ -64,3 +64,23 @@ Every detail was carefully chosen to create a space that feels both modern and t
 We absolutely love how this ensuite has turned out! 🛁✨
 
 From old and dated to beautiful and bespoke
+
+## Project 5 — New ensuite created from bedroom space (full build)
+Folder: `ensuite-2-new-build/` — has a 3-stage journey: before → construction → finished
+- `1-before-empty-bedroom.jpg` — unused bedroom, stripped floor
+- `2-during-stud-wall-framing.jpg` — timber stud walls + pocket door frame going up
+- `3-after-from-bedroom.jpg` — finished bedroom, view through pocket door into lit ensuite
+- `4-after-shower-vanity.jpg` — shower enclosure, oval LED mirror, white vanity, chrome towel rail
+- `5-after-toilet-vanity.jpg` — toilet unit, vanity, towel rail, LED mirror
+
+**Headline:** This transformation showcases how an unused bedroom space can be reimagined into a practical and luxurious ensuite, creating a private sanctuary while adding significant functionality, comfort and value to the home
+
+Our team managed every stage of this project including:
+- Building stud walls to create a new room layout including the framework for the pocket door
+- Plumbing and drainage installed from scratch
+- Electrical aspects completed
+- Installation of a contemporary vanity unit and LED mirror above, a modern toilet unit, towel radiator and a chrome shower enclosure
+
+Seeing the journey from the start, through to the construction phase and onto the finished bathroom is what makes projects like this so rewarding
+
+Thinking about adding an ensuite to your home? Get in touch to discuss how we can help transform your space.
