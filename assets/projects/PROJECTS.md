@@ -26,3 +26,25 @@ Folder: `bathroom-2/`
 Featuring a freestanding bath and bath tap, a modern shower enclosure with tropical wall tiles, a contemporary vanity unit with an LED mirror above, a traditional heated towel rail finished off with marble LVT flooring.
 
 The new layout makes the room feel significantly larger while combining practical family living with a touch of everyday luxury. The contrast between the original bathroom and the finished space shows how impactful a thoughtful design can be.
+
+## Project 3 — Bathroom renovation
+Folder: `bathroom-3/`
+- `before.jpg` — original bathroom (navy tiles, patterned border, pedestal basin)
+- `after-wide.jpg` — walk-in shower, lit niches, back-to-wall toilet, window
+- `after-shower-niches.jpg` — shower close-up with illuminated recessed niches
+- `after-double-vanity.jpg` — fluted double vanity, arched LED mirrors, tall cabinet, bronze taps
+
+**Headline:** We have transformed an outdated bathroom, complete with traditional sanitaryware, patterned border tiles and a built-in bath, to a completely reimagined sophisticated modern retreat
+
+Key Features:
+- A fluted effect wall hung double vanity unit with wall mounted taps and a matching tall storage cabinet
+- Large-format stone-effect wall tiles
+- A Walk-in shower
+- Illuminated recessed shower niches
+- A tiled back to wall toilet unit with a concealed cistern
+- Wood-effect flooring for warmth and texture
+- Coordinated bronze brassware and accessories throughout
+
+The combination of natural wood tones and contemporary tiling has created a bathroom that feels both luxurious and inviting
+
+From tired and dated to elegant and timeless.
