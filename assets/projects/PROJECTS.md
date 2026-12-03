@@ -99,3 +99,22 @@ This kitchen renovation has completely refreshed the heart of the home, featurin
 The result is a stylish modern & practical space designed for everyday living.
 
 Kitchen Supplied by Howdens Burgess Hill
+
+## Project 7 — Kitchen renovation
+Folder: `kitchen-2/`
+- `before.jpg` — cluttered kitchen, freestanding cooker, herringbone vinyl
+- `after.jpg` — white high-gloss units, black marble worktops, black extractor + spot track, marble-effect LVT
+
+**Headline:** Another fantastic kitchen renovation completed for a happy customer!
+
+This tired and dated kitchen has been transformed into a bright, modern, and stylish space featuring sleek white high-gloss units, marble-effect LVT flooring, and contemporary black fixtures.
+
+Our team carried out:
+- Full kitchen rip-out and disposal
+- All Plumbing works
+- Electrical alterations and new lighting installation
+- New kitchen installation
+- New LVT flooring fitted throughout
+- Worktop, appliance and finishing carpentry works
+
+The result is a clean, modern kitchen that maximises both space and functionality while giving the room a completely fresh new look.
