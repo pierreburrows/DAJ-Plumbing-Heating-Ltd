@@ -183,3 +183,9 @@ This bathroom went from dated and dark to clean, modern, and timeless 🤍
 The stunning fluted wall-hung double vanity unit instantly opened the room up whilst the brushed brass accents added a premium feel throughout.
 
 The walk in shower provides you with a spa like feel and the curved brushed brass screen just oozes style 😍
+
+## Service — Boiler services, gas safety checks & heating works
+File: `services/heating/boiler-service-vaillant.jpg`
+- Engineer (Gas Safe Register badge on jumper) testing a Vaillant combi boiler with a flue gas analyser; neat copper pipework.
+- Use: Heating & Gas service section — boiler servicing, landlord gas safety certificates (CP12), heating installs/repairs.
+- Gas Safe registration number still needed to display the badge properly.
