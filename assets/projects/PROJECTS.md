@@ -163,3 +163,23 @@ We love the contrast of the dark green cabinets with the marble-effect worktops,
 - `brand/vans.jpg` — two silver Ford Transit Customs with DAJ livery (Y500 DAJ, Y900 DAJ) on a gravel drive under trees.
 - Phone shown on van livery: 07838 297882 (to confirm). Facebook + Instagram icons on van. Web: dajplumbing.co.uk
 - Use: About / "Meet the team" / trust section.
+
+## Project 10 — Bathroom renovation (fluted double vanity + curved brass screen)
+Folder: `bathroom-5/`
+- `before-basin-cupboard.jpg` — pedestal basin, louvred cupboard, dark floor tiles
+- `before-bath-toilet.jpg` — white bath with electric shower, dark floor tiles
+- `after-double-vanity.jpg` — fluted wall-hung double vanity, vessel basins, brass taps, backlit mirror
+- `after-curved-shower-screen.jpg` — curved brushed brass walk-in screen, lit niche, brass thermostatic valve
+- `after-overhead.jpg` — high-angle room view
+- `after-wide.jpg` — wide room view, vanity + shower
+- `after-from-door.jpg` — view from doorway towards window, towel rail
+
+Note: all photos high-resolution — strongest set; hero / featured-project candidate.
+
+**Headline:** From functional to flawless ✨
+
+This bathroom went from dated and dark to clean, modern, and timeless 🤍
+
+The stunning fluted wall-hung double vanity unit instantly opened the room up whilst the brushed brass accents added a premium feel throughout.
+
+The walk in shower provides you with a spa like feel and the curved brushed brass screen just oozes style 😍
