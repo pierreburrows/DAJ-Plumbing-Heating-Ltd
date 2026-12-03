@@ -84,3 +84,18 @@ Our team managed every stage of this project including:
 Seeing the journey from the start, through to the construction phase and onto the finished bathroom is what makes projects like this so rewarding
 
 Thinking about adding an ensuite to your home? Get in touch to discuss how we can help transform your space.
+
+## Project 6 — Kitchen renovation
+Folder: `kitchen-1/`
+- `before.jpg` — white shaker-style units, freestanding cooker, floral tiles
+- `after.jpg` — sage green cabinets, dark worktops, built-in oven, filament pendant lights
+
+Note: before/after are shot from closely matching angles (washing machine in same spot) — ideal for a drag-slider comparison.
+
+**Headline:** From dated and tired to modern and stylish.
+
+This kitchen renovation has completely refreshed the heart of the home, featuring contemporary sage green cabinets, sleek worktops, upgraded lighting, and new appliances.
+
+The result is a stylish modern & practical space designed for everyday living.
+
+Kitchen Supplied by Howdens Burgess Hill
